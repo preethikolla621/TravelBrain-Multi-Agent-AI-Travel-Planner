@@ -221,21 +221,3 @@ Push to your fork:
 git push origin feature/your-feature-name
 ```
 
-Then open a **pull request** against `main` describing what you changed, why,
-and how you tested it.
-
-### Reporting bugs and suggesting ideas
-
-Open an [issue](https://github.com/KalyanM45/TravelBrain-Multi-Agent-AI-Travel-Planner/issues).
-For bugs, include what you did, what you expected, what happened instead, and
-any error output from the terminal.
-
-## 🎉 Acknowledgements <a name = "acknowledgement"></a>
-
-- [Groq](https://groq.com/) for fast AI inference
-- [Tavily](https://tavily.com/), [AviationStack](https://aviationstack.com/) and
-  [OpenWeather](https://openweathermap.org/) for the live travel data
-
----
-
-Licensed under the **GNU General Public License v3.0**. See [LICENSE](LICENSE).
